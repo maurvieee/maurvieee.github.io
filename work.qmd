@@ -1,0 +1,12 @@
+---
+title: "Work Experience"
+editor: source
+---
+
+## Headers
+
+And some text. And you can have lists:
+
+- item 1
+- item 2
+    - subitem

@@ -1,5 +1,54 @@
 [
   {
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Lemurs!\n\n\n\n\n\n\n\n\nDec 7, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nMy first blog post\n\n\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "work.html",
+    "href": "work.html",
+    "title": "Work Experience",
+    "section": "",
+    "text": "And some text. And you can have lists:\n\nitem 1\nitem 2\n\nsubitem"
+  },
+  {
+    "objectID": "work.html#headers",
+    "href": "work.html#headers",
+    "title": "Work Experience",
+    "section": "",
+    "text": "And some text. And you can have lists:\n\nitem 1\nitem 2\n\nsubitem"
+  },
+  {
+    "objectID": "posts/lemur_city.html",
+    "href": "posts/lemur_city.html",
+    "title": "Lemurs!",
+    "section": "",
+    "text": "With text!"
+  },
+  {
+    "objectID": "posts/lemur_city.html#this-is-a-blog-post",
+    "href": "posts/lemur_city.html#this-is-a-blog-post",
+    "title": "Lemurs!",
+    "section": "",
+    "text": "With text!"
+  },
+  {
+    "objectID": "posts/my_first_blog.html",
+    "href": "posts/my_first_blog.html",
+    "title": "My first blog post",
+    "section": "",
+    "text": "With text!"
+  },
+  {
+    "objectID": "posts/my_first_blog.html#this-is-my-first-blog-post",
+    "href": "posts/my_first_blog.html#this-is-my-first-blog-post",
+    "title": "My first blog post",
+    "section": "",
+    "text": "With text!"
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Maurvie Iyoya",

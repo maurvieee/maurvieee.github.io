@@ -1,0 +1,11 @@
+---
+title: "Lemurs!"
+date: "December 7, 2026"
+editor: source
+--- 
+
+## This is a blog post! 
+
+With text!
+
+![](../lemurs.jpg)
